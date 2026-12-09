@@ -35,7 +35,7 @@ const HeroSection = () => {
 
           <p className="text-base md:text-xl text-secondary-foreground/85 mb-8 md:mb-10 max-w-2xl leading-relaxed">
             Atendimento rápido e equipamentos de ponta para obras de pequeno, médio e grande porte em{" "}
-            <strong className="text-secondary-foreground">Joinville e região</strong>.
+            <strong className="text-secondary-foreground">São Francisco do Sul e região</strong>.
           </p>
           
           <div className="flex flex-col xl:flex-row items-center xl:items-start gap-8 mt-4 md:mt-8 w-full">
