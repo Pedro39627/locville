@@ -19,8 +19,8 @@ const ContactSection = () => {
               <div>
                 <h3 className="font-bold text-secondary-foreground mb-1">Endereço</h3>
                 <p className="text-secondary-foreground/60 text-sm leading-relaxed">
-                  R. Pref. Helmuth Fallgatter, 2260 - Boa Vista,<br />
-                  Joinville - SC, 89206-101
+                  Rua Porto Belo, 165 - Ubatuba,<br />
+                  São Francisco do Sul - SC, 89206-101
                 </p>
               </div>
             </div>
